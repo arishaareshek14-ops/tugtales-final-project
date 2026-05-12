@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalog</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="catalog.html">Catalog</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="page-hero">
+    <h1>Product Catalog</h1>
+    <p>Explore our most loved dog toys.</p>
+</section>
+
+<section class="catalog-grid">
+
+    <div class="product-card">
+        <img src="https://static.sinsay.com/media/catalog/product/1/7/178IV-50X-001-1-1173307.jpg" alt="Toy">
+
+        <h3>Rope Tug Toy</h3>
+
+        <p>Perfect for energetic play sessions.</p>
+
+        <button onclick="showProduct(
+        'Rope Tug Toy',
+        'Strong rope toy designed for energetic dogs and interactive play.',
+        'https://static.sinsay.com/media/catalog/product/1/7/178IV-50X-001-1-1173307.jpg',
+        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbg4Gt7NPH-wK07x5aLvMMbBlsaxMDiVTPXQ&s'
+        )">
+        View Product
+        </button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://npicpet.com/cdn/shop/articles/dog_bone_ea17d9c4-a46d-408b-b719-c13a7ead0258.jpg?v=1756104440" alt="Toy">
+
+        <h3>Chew Bone</h3>
+
+        <p>Durable and safe chewing toy.</p>
+
+        <button onclick="showProduct(
+        'Chew Bone',
+        'Durable chew bone made for healthy chewing habits and stress relief.',
+        'https://npicpet.com/cdn/shop/articles/dog_bone_ea17d9c4-a46d-408b-b719-c13a7ead0258.jpg?v=1756104440',
+        'https://img-1.kwcdn.com/product/open/de3281a95d51435fbfe59bc43036d72f-goods.jpeg?imageView2/2/w/800/q/70/format/avif'
+        )">
+        View Product
+        </button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://pawsclub.co.nz/cdn/shop/files/2025-07-15_2.57.51.png?v=1752549051&width=800" alt="Toy">
+
+        <h3>Interactive Ball</h3>
+
+        <p>Designed for active and playful dogs.</p>
+
+        <button onclick="showProduct(
+        'Interactive Ball',
+        'Fun interactive ball that keeps dogs active and entertained.',
+        'https://pawsclub.co.nz/cdn/shop/files/2025-07-15_2.57.51.png?v=1752549051&width=800',
+        'https://img-1.kwcdn.com/product/fancy/82123758-31ad-45b2-83a4-65d60b0f08ff.jpg?imageView2/2/w/800/q/70/format/avif'
+        )">
+        View Product
+        </button>
+    </div>
+
+</section>
+
+<footer>
+<p>© 2026 TugTales</p>
+</footer>
+
+<div id="product-popup">
+
+    <div class="popup-content">
+
+        <span class="close-btn" onclick="closePopup()">×</span>
+
+        <h2 id="popup-title"></h2>
+
+        <p id="popup-description"></p>
+
+        <div class="popup-images">
+            <img id="popup-image1" src="">
+            <img id="popup-image2" src="">
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function showProduct(title, description, image1, image2) {
+
+    document.getElementById("popup-title").innerText = title;
+    document.getElementById("popup-description").innerText = description;
+
+    document.getElementById("popup-image1").src = image1;
+    document.getElementById("popup-image2").src = image2;
+
+    document.getElementById("product-popup").style.display = "flex";
+}
+
+function closePopup() {
+    document.getElementById("product-popup").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>

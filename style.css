@@ -1,0 +1,342 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #eef2f3;
+}
+
+nav {
+    background: #f2f2f2;
+    padding: 18px 20px;
+}
+
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #e76f51;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: #d7ecef;
+}
+
+#hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 20px;
+    background: #fff3e0;
+}
+
+#hero img {
+    max-width: 400px;
+}
+
+#features {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    background: #f3e5f5;
+}
+
+.feature {
+    width: 30%;
+    text-align: center;
+}
+
+#contact {
+    padding: 40px 20px;
+    background: #e1f5fe;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#contact input,
+#contact textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #ccc;
+}
+
+.hero {
+    height: 80vh;
+    background: url("https://images.unsplash.com/photo-1558788353-f76d92427f16") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.hero-overlay {
+    background: rgba(0,0,0,0.45);
+    padding: 40px;
+    text-align: center;
+    border-radius: 20px;
+    backdrop-filter: blur(4px);
+}
+
+.btn {
+    background: #e76f51;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.features {
+    padding: 60px;
+    text-align: center;
+    background: #ececec;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.cta {
+    background: #e76f51;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+.btn-light {
+    background: white;
+    color: #e76f51;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-light:hover {
+    transform: scale(1.05);
+}
+
+.page-hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(to right, #e7b8a6, #f6ddd3);
+}
+
+.page-hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 80px;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+.about-image img {
+    width: 350px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.service-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 80px;
+    flex-wrap: wrap;
+    background: #ececec;
+}
+
+.service-card {
+    background: white;
+    width: 280px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    padding: 80px 20px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    min-height: 120px;
+}
+
+.contact-form button,
+.product-card button {
+    background: #e76f51;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contact-form button:hover,
+.product-card button:hover,
+.btn:hover,
+.btn-light:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.catalog-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 80px;
+    flex-wrap: wrap;
+    background: #ececec;
+}
+
+.product-card {
+    background: white;
+    width: 280px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin-top: 20px;
+}
+
+.product-card p {
+    padding: 0 20px;
+}
+
+#product-popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.popup-content {
+    background: white;
+    width: 700px;
+    max-width: 90%;
+    padding: 40px;
+    border-radius: 20px;
+    position: relative;
+    text-align: center;
+    animation: popupFade 0.3s ease;
+}
+
+.popup-images {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.popup-images img {
+    width: 250px;
+    border-radius: 15px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@keyframes popupFade {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
